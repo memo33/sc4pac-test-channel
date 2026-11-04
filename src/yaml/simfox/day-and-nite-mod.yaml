@@ -1,0 +1,24 @@
+group: "simfox"
+name: "day-and-nite-mod"
+version: "1.0"
+subfolder: "150-mods"
+
+variants:
+- variant: { nightmode: standard }
+- variant: { nightmode: dark }
+  assets:
+  - assetId: "simfox-day-and-nite-modd"
+
+info:
+  summary: "Alter the appearence of Day and Night view (DarkNite mod)"
+  description: "If you install this, choose the DarkNite versions of any BATs you download."
+  author: "SimFox"
+  website: "https://community.simtropolis.com/files/file/23089-simfox-day-and-nite-modd/"
+  images:
+    - https://www.simtropolis.com/objects/screens/monthly_08_2011/0d98a026f5b952e8a0fe90c15ae81ef6-daynnitestex.jpg
+
+---
+assetId: "simfox-day-and-nite-modd"
+version: "1.0"
+lastModified: "2021-09-19T12:25:00Z"
+url: "https://community.simtropolis.com/files/file/23089-simfox-day-and-nite-modd/?do=download"

@@ -1,5 +1,5 @@
-extra-channels:
-- https://memo33.github.io/sc4pac/channel/
+# extra-channels:
+# - https://memo33.github.io/sc4pac/channel/
 subfolders:
 - 050-load-first
 - 052-load-first
