@@ -1,0 +1,23 @@
+assetId: nam-dll
+version: "1.4.2"
+lastModified: "2026-11-28T11:42:03Z"
+url: https://github.com/NAMTeam/nam-dll/releases/download/1.4.2/NAM-dll-1.4.2.zip
+checksum:
+  sha256: 145fee8634ee11511ac6ea61bf082ef37e0b6bb56929e1a6501e7da49bdd66e7
+attestation:
+  sourceDigest: 2beb317a5ddc025f2e659c80d856b28b31aa34a9
+  signerWorkflow: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml
+  signerDigest: c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
+  attestationHttpUrl: https://github.com/NAMTeam/nam-dll/attestations/73434035
+
+---
+group: nam
+name: dll
+version: "1.4.2"
+subfolder: 150-mods
+assets:
+  - assetId: nam-dll
+    withChecksum:
+      - include: "/NAM\\.dll$"
+        sha256: bdd07436264584ddc468b09f3d602c9b7723d7c7dba6570b11b6432d2abf039b
+
